@@ -1,0 +1,21 @@
+# Compiled Binaries
+*.exe
+*.out
+*.bin
+
+# Object Files
+*.o
+*.obj
+
+# IDE Folders (Visual Studio / VS Code)
+.vscode/
+.vs/
+out/
+build/
+bin/
+
+# Debug symbols
+*.pdb
+
+# Editor temporary files
+*.swp
